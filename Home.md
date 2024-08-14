@@ -1,1 +1,3 @@
-Welcome to the TedAlden wiki!
+# Ted's Portfolio
+
+- View my [[ projects | Projects ]].
