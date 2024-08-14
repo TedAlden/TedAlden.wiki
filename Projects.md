@@ -3,6 +3,8 @@
 
 ***
 
+### 2024
+
 <table>
 <tr>
 <td>
@@ -36,6 +38,11 @@ University third-year project. Created a web-application that allows users to co
 
 </td>
 </tr>
+</table>
+
+### 2023
+
+<table>
 <tr>
 <td>
   
@@ -71,3 +78,7 @@ University assignment to make a clone of the board game *'The Settlers of Catan'
 </td>
 </tr>
 </table>
+
+### 2022
+
+Todo...
