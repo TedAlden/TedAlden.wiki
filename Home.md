@@ -1,7 +1,6 @@
-# Ted's Portfolio
-
-
 | [[ Home ]] | [[ Projects ]] | [[ Resume ]] |
 | - | - | - |
 
-- View my [[ projects | Projects ]].
+***
+
+Welcome to my portfolio page.
