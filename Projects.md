@@ -1,4 +1,7 @@
-# My Projects
+| [[ Home ]] | [[ Projects ]] | [[ Resume ]] |
+| - | - | - |
+
+***
 
 <table>
 <tr>
